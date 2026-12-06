@@ -1,28 +1,10 @@
 - repo: homebrew
   srcname: zizmor
   visiblename: zizmor
-  version: 1.33.1
-  origversion: null
-  status: newest
-  summary: Find security issues in GitHub Actions setups
-- repo: homebrew
-  srcname: zizmor
-  visiblename: zizmor
   version: HEAD
   origversion: null
   status: rolling
   summary: Find security issues in GitHub Actions setups
-- repo: chimera
-  subrepo: user
-  srcname: zizmor
-  binname: zizmor-fishcomp
-  visiblename: zizmor-fishcomp
-  version: 1.16.0
-  origversion: 1.16.0-r0
-  status: outdated
-  summary: Static analysis for GitHub Actions (fish completions)
-  licenses:
-    - MIT
 - repo: alpine_3_24
   subrepo: community
   srcname: zizmor
@@ -43,6 +25,32 @@
   visiblename: zizmor-doc
   version: 1.25.2
   origversion: 1.25.2-r0
+  status: outdated
+  summary: A static analysis tool for GitHub Actions (documentation)
+  maintainers:
+    - tbperrotta@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: zizmor
+  binname: zizmor
+  visiblename: zizmor
+  version: 1.27.0
+  origversion: 1.27.0-r1
+  status: outdated
+  summary: A static analysis tool for GitHub Actions
+  maintainers:
+    - tbperrotta@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: zizmor
+  binname: zizmor-doc
+  visiblename: zizmor-doc
+  version: 1.27.0
+  origversion: 1.27.0-r1
   status: outdated
   summary: A static analysis tool for GitHub Actions (documentation)
   maintainers:
@@ -97,9 +105,9 @@
   srcname: zizmor
   binname: zizmor
   visiblename: zizmor
-  version: 1.33.0
-  origversion: 1.33.0-1
-  status: outdated
+  version: 1.33.1
+  origversion: 1.33.1-1
+  status: newest
   summary: A static analysis tool for GitHub Actions
   licenses:
     - MIT
@@ -151,6 +159,17 @@
 - repo: chimera
   subrepo: user
   srcname: zizmor
+  binname: zizmor-fishcomp
+  visiblename: zizmor-fishcomp
+  version: 1.16.0
+  origversion: 1.16.0-r0
+  status: outdated
+  summary: Static analysis for GitHub Actions (fish completions)
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: zizmor
   binname: zizmor-nucomp
   visiblename: zizmor-nucomp
   version: 1.16.0
@@ -189,6 +208,13 @@
     - tagattie@freebsd.org
   categories:
     - devel
+- repo: homebrew
+  srcname: zizmor
+  visiblename: zizmor
+  version: 1.33.1
+  origversion: null
+  status: newest
+  summary: Find security issues in GitHub Actions setups
 - repo: macports
   srcname: security/zizmor
   binname: zizmor
@@ -219,9 +245,9 @@
   srcname: zizmor
   binname: zizmor
   visiblename: zizmor
-  version: 1.31.1
-  origversion: 1.31.1-1
-  status: outdated
+  version: 1.33.1
+  origversion: 1.33.1-1
+  status: newest
   summary: A static analysis tool for GitHub Actions
   licenses:
     - MIT
@@ -230,9 +256,9 @@
   srcname: zizmor
   binname: zizmor
   visiblename: zizmor
-  version: 1.33.0
-  origversion: 1.33.0-1
-  status: outdated
+  version: 1.33.1
+  origversion: 1.33.1-1
+  status: newest
   summary: A static analysis tool for GitHub Actions
   licenses:
     - MIT
@@ -240,9 +266,9 @@
   srcname: mingw-w64-zizmor
   binname: mingw-w64-clang-x86_64-zizmor
   visiblename: mingw-w64-clang-x86_64-zizmor
-  version: 1.33.0
-  origversion: 1.33.0-1
-  status: outdated
+  version: 1.33.1
+  origversion: 1.33.1-1
+  status: newest
   summary: A static analysis tool for GitHub Actions (mingw-w64)
   licenses:
     - spdx:MIT
@@ -250,9 +276,9 @@
   srcname: mingw-w64-zizmor
   binname: mingw-w64-clang-aarch64-zizmor
   visiblename: mingw-w64-clang-aarch64-zizmor
-  version: 1.33.0
-  origversion: 1.33.0-1
-  status: outdated
+  version: 1.33.1
+  origversion: 1.33.1-1
+  status: newest
   summary: A static analysis tool for GitHub Actions (mingw-w64)
   licenses:
     - spdx:MIT
@@ -260,9 +286,9 @@
   srcname: mingw-w64-zizmor
   binname: mingw-w64-ucrt-x86_64-zizmor
   visiblename: mingw-w64-ucrt-x86_64-zizmor
-  version: 1.33.0
-  origversion: 1.33.0-1
-  status: outdated
+  version: 1.33.1
+  origversion: 1.33.1-1
+  status: newest
   summary: A static analysis tool for GitHub Actions (mingw-w64)
   licenses:
     - spdx:MIT
@@ -302,9 +328,20 @@
 - repo: nix_stable_26_05
   srcname: zizmor
   visiblename: zizmor
-  version: 1.32.0
+  version: 1.33.1
   origversion: null
-  status: outdated
+  status: newest
+  summary: Tool for finding security issues in GitHub Actions setups
+  maintainers:
+    - thomas@gerbet.me
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: zizmor
+  visiblename: zizmor
+  version: 1.33.1
+  origversion: null
+  status: newest
   summary: Tool for finding security issues in GitHub Actions setups
   maintainers:
     - thomas@gerbet.me
@@ -313,9 +350,9 @@
 - repo: nix_unstable
   srcname: zizmor
   visiblename: zizmor
-  version: 1.32.0
+  version: 1.33.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Tool for finding security issues in GitHub Actions setups
   maintainers:
     - thomas@gerbet.me
@@ -344,9 +381,9 @@
     - zizmor-fish-completion
     - zizmor-zsh-completion
   visiblename: zizmor
-  version: 1.32.0
-  origversion: 1.32.0-1.1
-  status: outdated
+  version: 1.33.1
+  origversion: 1.33.1-1.1
+  status: newest
   summary: A static analysis tool for GitHub Actions
   licenses:
     - MIT
@@ -362,25 +399,14 @@
     - zizmor-fish-completion
     - zizmor-zsh-completion
   visiblename: zizmor
-  version: 1.32.0
-  origversion: 1.32.0-85.2
-  status: outdated
+  version: 1.33.1
+  origversion: 1.33.1-87.3
+  status: newest
   summary: A static analysis tool for GitHub Actions
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: zizmor
-  binname: zizmor
-  visiblename: zizmor
-  version: 1.31.1
-  origversion: 1.31.1-1
-  status: outdated
-  summary: A static analysis tool for GitHub Actions
-  licenses:
-    - MIT
 - repo: pypi
   srcname: zizmor
   binname: zizmor
@@ -401,10 +427,19 @@
 - repo: slackbuilds
   srcname: development/zizmor
   visiblename: development/zizmor
-  version: 1.32.0
+  version: 1.33.1
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - andrew.clemons@gmail.com
   categories:
     - development
+- repo: wikidata
+  srcname: Q142318042
+  visiblename: zizmor
+  version: 1.33.1
+  origversion: null
+  status: newest
+  summary: linter for GitHub Actions
+  licenses:
+    - MIT License
