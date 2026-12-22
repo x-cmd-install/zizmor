@@ -14,15 +14,15 @@ x install zizmor
 
 ## Code insight
 
-Total: **72,709** lines of code across **578** files in the top 5 languages.
+Total: **72,725** lines of code across **578** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 48,362 | 2,508 | 5,609 | 175 |
-| Json | 13,003 | 0 | 114 | 37 |
+| Json | 13,007 | 0 | 114 | 37 |
 | Yaml | 9,592 | 1,169 | 1,629 | 343 |
 | Python | 1,051 | 130 | 287 | 9 |
-| Toml | 424 | 10 | 60 | 14 |
+| Toml | 429 | 10 | 61 | 14 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **72,709** lines of code across **578** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.33.1` (2026-11-22)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 7,364 · **Forks**: 306 · **Open issues**: 771 · **Contributors**: 119
+- **Stars**: 7,370 · **Forks**: 309 · **Open issues**: 772 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 1644 · **Open PRs**: 33 · **Closed issues**: 623 · **Open issues**: 148 · **Commits**: 1723
+- **Releases**: 97 · **Merged PRs**: 1647 · **Open PRs**: 37 · **Closed issues**: 623 · **Open issues**: 149 · **Commits**: 1726
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 12 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 33 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 76 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 33 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 76 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for zizmor lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:38:52Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:54:38Z._
