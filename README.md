@@ -38,22 +38,22 @@ Total: **72,801** lines of code across **578** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,397 · **Forks**: 311 · **Open issues**: 775 · **Contributors**: 120
+- **Stars**: 7,398 · **Forks**: 312 · **Open issues**: 775 · **Contributors**: 120
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 1656 · **Open PRs**: 33 · **Closed issues**: 627 · **Open issues**: 148 · **Commits**: 1735
+- **Releases**: 97 · **Merged PRs**: 1656 · **Open PRs**: 37 · **Closed issues**: 628 · **Open issues**: 147 · **Commits**: 1735
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-01 | 12 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-02 | 33 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-07 | 75 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 33 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 74 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for zizmor lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:40:05Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:44:25Z._
