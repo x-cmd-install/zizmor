@@ -32,38 +32,38 @@ Total: **72,801** lines of code across **578** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.33.1` (2026-11-22)
-- **Last commit**: 2026-12-28
+- **Latest**: `v1.34.0` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 7,398 · **Forks**: 312 · **Open issues**: 775 · **Contributors**: 120
+- **Stars**: 7,405 · **Forks**: 312 · **Open issues**: 775 · **Contributors**: 120
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 1656 · **Open PRs**: 37 · **Closed issues**: 628 · **Open issues**: 147 · **Commits**: 1735
+- **Releases**: 98 · **Merged PRs**: 1658 · **Open PRs**: 36 · **Closed issues**: 628 · **Open issues**: 147 · **Commits**: 1737
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 12 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 33 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 74 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 34 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 75 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [zizmor-aarch64-apple-darwin.tar.gz](https://github.com/woodruffw/zizmor/releases/download/v1.33.1/zizmor-aarch64-apple-darwin.tar.gz) | 9.1 MiB | `native/darwin/arm64` |
-| [zizmor-aarch64-unknown-linux-gnu.tar.gz](https://github.com/woodruffw/zizmor/releases/download/v1.33.1/zizmor-aarch64-unknown-linux-gnu.tar.gz) | 9.4 MiB | `native/linux/arm64/glibc` |
-| [zizmor-x86_64-apple-darwin.tar.gz](https://github.com/woodruffw/zizmor/releases/download/v1.33.1/zizmor-x86_64-apple-darwin.tar.gz) | 9.6 MiB | `native/darwin/x64` |
-| [zizmor-x86_64-pc-windows-msvc.zip](https://github.com/woodruffw/zizmor/releases/download/v1.33.1/zizmor-x86_64-pc-windows-msvc.zip) | 8.9 MiB | `native/win/x64` |
-| [zizmor-x86_64-unknown-linux-gnu.tar.gz](https://github.com/woodruffw/zizmor/releases/download/v1.33.1/zizmor-x86_64-unknown-linux-gnu.tar.gz) | 9.8 MiB | `native/linux/x64/glibc` |
+| [zizmor-aarch64-apple-darwin.tar.gz](https://github.com/woodruffw/zizmor/releases/download/v1.34.0/zizmor-aarch64-apple-darwin.tar.gz) | 9.0 MiB | `native/darwin/arm64` |
+| [zizmor-aarch64-unknown-linux-gnu.tar.gz](https://github.com/woodruffw/zizmor/releases/download/v1.34.0/zizmor-aarch64-unknown-linux-gnu.tar.gz) | 9.3 MiB | `native/linux/arm64/glibc` |
+| [zizmor-x86_64-apple-darwin.tar.gz](https://github.com/woodruffw/zizmor/releases/download/v1.34.0/zizmor-x86_64-apple-darwin.tar.gz) | 9.5 MiB | `native/darwin/x64` |
+| [zizmor-x86_64-pc-windows-msvc.zip](https://github.com/woodruffw/zizmor/releases/download/v1.34.0/zizmor-x86_64-pc-windows-msvc.zip) | 8.8 MiB | `native/win/x64` |
+| [zizmor-x86_64-unknown-linux-gnu.tar.gz](https://github.com/woodruffw/zizmor/releases/download/v1.34.0/zizmor-x86_64-unknown-linux-gnu.tar.gz) | 9.8 MiB | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for zizmor lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:44:25Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:24:05Z._
