@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 9470500,
       "digest": "sha256:11900d0d5422481b8991367e94ae4951f351060948e3ba8cd5d7436c6bc8ae0d",
-      "download_count": 1527,
+      "download_count": 2497,
       "created_at": "2026-12-29T19:05:39Z",
       "updated_at": "2026-12-29T19:05:41Z",
       "browser_download_url": "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9783199,
       "digest": "sha256:c150b694fae62a0e7f543dfac0ddb3d2662a2016d3948e5fb7c15ac28212f75f",
-      "download_count": 2711,
+      "download_count": 4304,
       "created_at": "2026-12-29T19:05:39Z",
       "updated_at": "2026-12-29T19:06:01Z",
       "browser_download_url": "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-aarch64-unknown-linux-gnu.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9953828,
       "digest": "sha256:ac98b6446bc3bf7d47f977414ffb2f4a61f870bfcd6dc264a859f96b958923e0",
-      "download_count": 412,
+      "download_count": 803,
       "created_at": "2026-12-29T19:05:39Z",
       "updated_at": "2026-12-29T19:05:41Z",
       "browser_download_url": "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-x86_64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9261953,
       "digest": "sha256:c80588cb3a9e2babd751f8eb0af2952b1e678b663ad35b0e75a67042514b76ba",
-      "download_count": 1170,
+      "download_count": 1852,
       "created_at": "2026-12-29T19:05:39Z",
       "updated_at": "2026-12-29T19:05:42Z",
       "browser_download_url": "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-x86_64-pc-windows-msvc.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 10230636,
       "digest": "sha256:00033f081cb32597a3b65c1eb127d463fa2ea3a568ff3f0c0a0b7eeb4c0fed50",
-      "download_count": 18851,
+      "download_count": 29893,
       "created_at": "2026-12-29T19:05:39Z",
       "updated_at": "2026-12-29T19:05:41Z",
       "browser_download_url": "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-x86_64-unknown-linux-gnu.tar.gz"
